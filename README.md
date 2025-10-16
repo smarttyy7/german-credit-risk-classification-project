@@ -1,4 +1,4 @@
-# Credit Risk Classification – Streamlit App
+# Credit Risk Classification – Streamlit App ( TCS BFSI Garage Hackathon 25th April )
 
 ## 📘 Overview
 This **Streamlit web application** allows users to interactively explore and classify credit risk based on user-provided inputs.  
@@ -67,7 +67,9 @@ Implemented and compared the following classifiers:
 ## 📈 Data Exploration & Visualization
 - Exploratory Data Analysis (EDA) performed on encoded data.  
 - Correlation heatmaps and distribution plots used to visualize relationships between features and target variable.
-
+![App Screenshot](images/credit_amount1.png)
+![App Screenshot](images/credit_amount2.png)
+![App Screenshot](images/correlation_heatmap.png)
 ---
 
 ## 🧾 Model Evaluation Reports
@@ -90,5 +92,5 @@ Users can input their data through the Streamlit interface to get instant predic
 - Among all tested classifiers, **XGBoost** demonstrated the highest accuracy and generalization.  
 - Proper **feature encoding** and **data cleaning** significantly improved model reliability.  
 - The application provides a **user-friendly interface** for real-time credit risk assessment.
-
+![App Screenshot](images/conclusion.png)
 ---
